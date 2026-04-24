@@ -1,8 +1,7 @@
 # AI Banking web app
-Free AI Banking at best rates in your network 
-More Updates Coming Soon !!!...
+Free AI Banking at best rates in your network ..
 
-## AI Bank Engine setup
+# AI Bank Engine setup
 ```
 npm install
 ```
